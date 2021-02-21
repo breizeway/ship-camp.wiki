@@ -1,5 +1,5 @@
 Welcome to the ship-camp wiki!
 
 ## Pages
-### [MVP Features]()
+### [MVP Features](https://github.com/breizeway/ship-camp/wiki/MVP-Features)
 ### [Database Schema]()
