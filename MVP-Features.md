@@ -79,7 +79,7 @@ A booking is a way to reserve a spot for a period of time.
   - delete existing bookings
 
 ## Spots Search
-An essential feature of Shipcamp is being able to search for and find the perfect spot. Any user may search for spots, whether logged in or not. Users may search by name, location, date, and accomodations.
+It is essential for a user to be able to search for and find the perfect spot. Any user may search for spots, whether logged in or not. Users may search by name, location, date, and accomodation.
 
 ### Features
 - search by:
