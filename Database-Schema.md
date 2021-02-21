@@ -1,1 +1,1 @@
-# t
+A visual representation of the database schema for Shipcamp may be found [here]().
