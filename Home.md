@@ -1,4 +1,4 @@
 Welcome to the ship-camp wiki!
 
-## [MVP Features]()
-## [Database Schema]()
+- [MVP Features]()
+- [Database Schema]()
