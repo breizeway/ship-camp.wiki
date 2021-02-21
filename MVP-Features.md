@@ -1,18 +1,21 @@
-MVP Features are the essential features that contribute toward a viable version of Shipcamp. 
+MVP Features are the essential features that contribute toward a viable version of Shipcamp.
 
 - [User Authentication](#user-authentication)
-- [Spots](#spots)
   - [Features](#features)
+- [Spots](#spots)
+  - [Features](#features-1)
   - [Actions](#actions)
 - [Bookings](#bookings)
-  - [Features](#features-1)
+  - [Features](#features-2)
 - [Spots Search](#spots-search)
+  - [Features](#features-3)
 - [Reviews](#reviews)
+  - [Features](#features-4)
 - [**Bonus**: Messaging](#bonus-messaging)
 - [**Bonus**: User/host profiles](#bonus-userhost-profiles)
 
 ## User Authentication
-Shipcamp has sophisticated user authentication that includes login, signup, user session, and logout funtionality. 
+Shipcamp has sophisticated user authentication that includes login, signup, user session, and logout funtionality.
 
 ### Features
 - A **logged-out user** may:
@@ -70,7 +73,7 @@ An essential feature of Shipcamp is being able to search for and find the perfec
 
 ### Features
 - search by:
-  - name 
+  - name
   - location
   - dates available
   - accomodations
