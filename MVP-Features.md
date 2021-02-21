@@ -11,8 +11,6 @@ MVP Features are the essential features that contribute toward a viable version 
   - [Features](#features-3)
 - [Reviews](#reviews)
   - [Features](#features-4)
-- [**Bonus**: Messaging](#bonus-messaging)
-- [**Bonus**: User/host profiles](#bonus-userhost-profiles)
 
 ## User Authentication
 Shipcamp has sophisticated user authentication that includes login, signup, user session, and logout funtionality.
