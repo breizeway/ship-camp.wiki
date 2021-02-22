@@ -44,8 +44,8 @@
 | checkOut | time | not null |
 | cancellationPolicy | integer | not null |
 | onArrival | integer | not null |
-| minStay | integer | not null |
-| bookingPeriod | integer | not null |
+| minStay | integer | not null (number of nights) |
+| bookingPeriod | integer | not null (number of months) |
 | maxGuests | integer | not null |
 | walk | integer | not null |
 | shelterIsProvided | boolean | not null |
