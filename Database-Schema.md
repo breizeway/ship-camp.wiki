@@ -50,6 +50,7 @@
 | walk | integer | not null |
 | shelterIsProvided | boolean | not null |
 | shelterType | integer | not null |
+| hostId | integer | not null, foreign key; references `Users` |
 | createdAt | timestamptz | not null |
 | updatedAt | timestamptz | not null |
 <br>
