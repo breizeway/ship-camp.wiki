@@ -15,7 +15,7 @@
 | hashedPassword | bytea | not null |
 | firstName | varchar(64) | not null |
 | lastName | varchar(64) | not null |
-| profilePhoto | varchar(256) |  |
+| profileImageUrl | varchar(256) |  |
 | isHost | binary | not null |
 | createdAt | timestamptz | not null |
 | updatedAt | timestamptz | not null |
@@ -59,7 +59,7 @@
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| source | varchar(256) | not null |
+| url | varchar(256) | not null |
 | spotId | integer | not null, foreign key; references `Spots` |
 | createdAt | timestamptz | not null |
 | updatedAt | timestamptz | not null |
