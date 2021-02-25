@@ -1,10 +1,14 @@
 - [`Users`](#users)
-- [`Bookings`](#bookings)
-- [`Spots`](#spots)
-- [`Photos`](#photos)
-- [`Reviews`](#reviews)
+- [`ShelterTypes`](#sheltertypes)
+- [`CancellationPolicies`](#cancellationpolicies)
+- [`ArrivalTypes`](#arrivaltypes)
+- [`AccessTypes`](#accesstypes)
 - [`Amenities`](#amenities)
+- [`Spots`](#spots)
 - [`SpotAmenities`](#spotamenities)
+- [`Photos`](#photos)
+- [`Bookings`](#bookings)
+- [`Reviews`](#reviews)
 
 ## `Users`
 | column name | data type | details |
@@ -21,14 +25,47 @@
 | updatedAt | timestamptz | not null |
 <br>
 
-## `Bookings`
+## `ShelterTypes`
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| startDate | date | not null |
-| endDate | date | not null |
-| spotId | integer | not null, foreign key; references `Spots` |
-| userId | integer | not null, foreign key; references `Users` |
+| description | varchar(64) | not null |
+| createdAt | timestamptz | not null |
+| updatedAt | timestamptz | not null |
+<br>
+
+## `CancellationPolicies`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| description | varchar(64) | not null |
+| createdAt | timestamptz | not null |
+| updatedAt | timestamptz | not null |
+<br>
+
+## `ArrivalTypes`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| description | varchar(64) | not null |
+| createdAt | timestamptz | not null |
+| updatedAt | timestamptz | not null |
+<br>
+
+## `AccessTypes`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| description | varchar(64) | not null |
+| createdAt | timestamptz | not null |
+| updatedAt | timestamptz | not null |
+<br>
+
+## `Amenities`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| description | varchar(64) | not null |
 | createdAt | timestamptz | not null |
 | updatedAt | timestamptz | not null |
 <br>
@@ -42,15 +79,27 @@
 | price | money | not null |
 | checkIn | time | not null |
 | checkOut | time | not null |
-| cancellationPolicy | integer | not null |
-| onArrival | integer | not null |
 | minStay | integer | not null (number of nights) |
 | bookingPeriod | integer | not null (number of months) |
 | maxGuests | integer | not null |
-| walk | integer | not null |
 | shelterIsProvided | boolean | not null |
-| shelterType | integer | not null |
+| shelterTypeId | integer | not null, foreign key; references `ShelterTypes` |
+| cancellationPolicyId | integer | not null, foreign key; references `CancellationPolicies` |
+| arrivalTypeId | integer | not null, foreign key; references `ArrivalTypes` |
+| accessTypeId | integer | not null, foreign key; references `AccessTypes` |
 | hostId | integer | not null, foreign key; references `Users` |
+| createdAt | timestamptz | not null |
+| updatedAt | timestamptz | not null |
+<br>
+
+## `SpotAmenities`
+Translation table between `Spots` and `Amenities`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| spotId | integer | not null, foreign key; references `Spots` |
+| amenityId | integer | not null, foreign key; references `Amenities` |
+| available | boolean | not null |
 | createdAt | timestamptz | not null |
 | updatedAt | timestamptz | not null |
 <br>
@@ -65,6 +114,19 @@
 | updatedAt | timestamptz | not null |
 <br>
 
+## `Bookings`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| startDate | date | not null |
+| endDate | date | not null |
+| spotId | integer | not null, foreign key; references `Spots` |
+| userId | integer | not null, foreign key; references `Users` |
+| createdAt | timestamptz | not null |
+| updatedAt | timestamptz | not null |
+<br>
+
+
 ## `Reviews`
 | column name | data type | details |
 | :- | :- | :- |
@@ -72,26 +134,6 @@
 | text | text | not null |
 | spotId | integer | not null, foreign key; references `Spots` |
 | userId | integer | not null, foreign key; references `Users` |
-| createdAt | timestamptz | not null |
-| updatedAt | timestamptz | not null |
-<br>
-
-## `Amenities`
-| column name | data type | details |
-| :- | :- | :- |
-| id | integer | not null, primary key |
-| description | varchar(32) | not null |
-| createdAt | timestamptz | not null |
-| updatedAt | timestamptz | not null |
-<br>
-
-## `SpotAmenities`
-Translation table between `Spots` and `Amenities`
-| column name | data type | details |
-| :- | :- | :- |
-| id | integer | not null, primary key |
-| spotId | integer | not null, foreign key; references `Spots` |
-| amenityId | integer | not null, foreign key; references `Amenities` |
 | createdAt | timestamptz | not null |
 | updatedAt | timestamptz | not null |
 <br>
