@@ -20,7 +20,7 @@
 | firstName | varchar(64) | not null |
 | lastName | varchar(64) | not null |
 | profileImageUrl | varchar(256) |  |
-| isHost | binary | not null |
+| isHost | boolean | not null |
 | createdAt | timestamptz | not null |
 | updatedAt | timestamptz | not null |
 <br>
